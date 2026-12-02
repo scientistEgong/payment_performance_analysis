@@ -1,0 +1,50 @@
+
+# ==========================================
+# DATA FILES
+# ==========================================
+
+# Ignore raw and processed data files
+*.csv
+*.xlsx
+*.parquet
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# PYTHON FILES
+# ==========================================
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# ENVIRONMENT FILES
+# ==========================================
+
+.venv/
+venv/
+.env
+.env.*
+
+# ==========================================
+# IDE AND SYSTEM FILES
+# ==========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# AI AGENT FILES
+# ==========================================
+
+.kombai/
